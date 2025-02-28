@@ -13,6 +13,8 @@ Project opdracht 1 : Creating a Modular control panel
 <details>
   <summary>Responsive</summary>
 
+<p> Voor het probleem van een te klein scherm, had ik al snel een oplossing. Ik maak de opstelling van de nintendo anders, de button gaan in plaats van naast het scherm, eronder.</p>
+
 * Volledige breedte 
 <br></br>
 ![Scherm­afbeelding 2025-02-28 om 14 59 13](https://github.com/user-attachments/assets/f4801637-0c9c-4203-bf5a-dc433c78a619)
