@@ -25,6 +25,14 @@ Project opdracht 1 : Creating a Modular control panel
 
 </details>
 
+<details>
+  <summary>Custom properties</summary>
+<p> Om de styling met CSS makkelijker te maken, ga ik gebruik maken van Custom properties in de :root. Het is natuurlijk mogelijk dat ik later in de styling sommige customs overschrijf, maar voor het noteren van de kleuren is dit overzichtelijker. </p>
+</details>
 
+<details>
+  <summary>Animaties in CSS</summary>
+<p> Voor dit project wil ik ervoor zorgen dat Kirby, (het karakter dat ik ga maken met pixel art) door de buttons bestuurt kan worden. Om dit te doen is het gebruik van animaties nodig. Dit kan door middel van @keyframes & animaties & :has(), maar ik ga hier mij nog verder in verdiepen.</p>
+</details>
  
 
