@@ -14,11 +14,11 @@ Project opdracht 1 : Creating a Modular control panel
   <summary>Responsive</summary>
 
 * Volledige breedte 
-<br>
+<br></br>
 ![Scherm­afbeelding 2025-02-28 om 14 59 13](https://github.com/user-attachments/assets/f4801637-0c9c-4203-bf5a-dc433c78a619)
 
 * Kleinste breedte
-<br>
+<br></br>
 ![Scherm­afbeelding 2025-02-28 om 15 00 05](https://github.com/user-attachments/assets/3fd59f92-8630-4d8c-acc8-93eebb302f70)
 
 </details>
