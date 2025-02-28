@@ -34,5 +34,11 @@ Project opdracht 1 : Creating a Modular control panel
   <summary>Animaties in CSS</summary>
 <p> Voor dit project wil ik ervoor zorgen dat Kirby, (het karakter dat ik ga maken met pixel art) door de buttons bestuurt kan worden. Om dit te doen is het gebruik van animaties nodig. Dit kan door middel van @keyframes & animaties & :has(), maar ik ga hier mij nog verder in verdiepen.</p>
 </details>
+
+<details>
+  <summary>Pixel art met CSS</summary>
+<p> Kirby is een roze computerspelpersonage van Nintendo die ik in pixel art wil ga namaken. Als het kan, zou ik de achtergrond van het spel ook maken met pixelart. Pixel art is mogelijk met box-shadow:calc(). Wederom heb ik hiermee geen ervaring, dus het wordt een experiment of het werkt! </p>
+</details>
+ 
  
 
