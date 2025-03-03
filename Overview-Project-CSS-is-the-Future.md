@@ -10,6 +10,8 @@ Project opdracht 1 : Creating a Modular control panel
 
 ## Hoe ga ik het project uitwerken
 
+![Scherm­afbeelding 2025-02-28 om 15 13 36](https://github.com/user-attachments/assets/d96cc6f5-7822-43b9-b847-63267c213b98)
+
 <details>
   <summary>Responsive</summary>
 
@@ -40,8 +42,6 @@ Project opdracht 1 : Creating a Modular control panel
 <p> Kirby is een roze computerspelpersonage van Nintendo die ik in pixel art wil ga namaken. Als het kan, zou ik de achtergrond van het spel ook maken met pixelart. Pixel art is mogelijk met box-shadow:calc(). Wederom heb ik hiermee geen ervaring, dus het wordt een experiment of het werkt! </p>
 </details>
 
-
-![Scherm­afbeelding 2025-02-28 om 15 13 36](https://github.com/user-attachments/assets/d96cc6f5-7822-43b9-b847-63267c213b98)
 <img width="936" alt="Scherm­afbeelding 2025-03-03 om 10 29 53" src="https://github.com/user-attachments/assets/03218159-3127-4fab-aaef-f9a725e146af" />
  
 
