@@ -11,4 +11,8 @@ Mijn bedoeling was om het bovenste gedeelte van de ul onder de section te zetten
 
 <img width="850" alt="Scherm­afbeelding 2025-03-03 om 15 52 08" src="https://github.com/user-attachments/assets/9644a64e-7b34-4e4b-80d7-96942470e4b5" />
 
-Ik vond het maken in vscode met css wel minder fijn werken, dus ben ik overgestapt naar Codepen.
+Ik vond het maken in Vscode met css wel minder fijn werken, dus ben ik overgestapt naar Codepen.
+Deze poging ging iets beter. Het is mij gelukt om de divjes achter een div te zetten, werken met position: absolute; en positon:relative; moet ik nog leren want heb ik dit nooit gebruikt in desigsn. 
+
+<img width="1215" alt="Scherm­afbeelding 2025-03-03 om 15 55 12" src="https://github.com/user-attachments/assets/33c5f392-9f33-4f3b-8e6a-82d370e4e459" />
+
