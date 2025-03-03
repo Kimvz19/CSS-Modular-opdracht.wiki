@@ -42,6 +42,6 @@ Project opdracht 1 : Creating a Modular control panel
 
 
 ![Scherm­afbeelding 2025-02-28 om 15 13 36](https://github.com/user-attachments/assets/d96cc6f5-7822-43b9-b847-63267c213b98)
-
+<img width="936" alt="Scherm­afbeelding 2025-03-03 om 10 29 53" src="https://github.com/user-attachments/assets/03218159-3127-4fab-aaef-f9a725e146af" />
  
 
