@@ -18,4 +18,7 @@ Deze poging ging iets beter. Het is mij gelukt om de divjes achter een div te ze
 
 
 ## 4 maart 2025 - Tweede poging
+Vandaag ben ik begonnen met een nieuwe mindset & met de ervaringen van de dag ervoor. Het is mij gelukt om de eerste 2 button te stylen + responsive te maken. Maar toen ik de 2 button daarboven ging toevoegen, en later de responsiveness ging bekijken van iphone SE schrok ik! Het loopt nog steeds niet goed!!!
+
+<img width="913" alt="Scherm­afbeelding 2025-03-04 om 14 22 00" src="https://github.com/user-attachments/assets/aa407b82-f531-42b4-b94a-78d77b6f79d4" />
 
