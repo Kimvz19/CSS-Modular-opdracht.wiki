@@ -1,4 +1,4 @@
-**3 maart 2025 - Eerste poging **
+## 3 maart 2025 - Eerste poging
 ***
 
 Vandaag heb ik geprobeerd om de basis van de Nintendo switch lite te maken. Dit ging alleen zo makkelijk zodat ik had gehoopt!
@@ -17,5 +17,5 @@ Deze poging ging iets beter. Het is mij gelukt om de divjes achter een div te ze
 <img width="1215" alt="Scherm­afbeelding 2025-03-03 om 15 55 12" src="https://github.com/user-attachments/assets/33c5f392-9f33-4f3b-8e6a-82d370e4e459" />
 
 
-** 4 maart 2025 - Tweede poging **
+## 4 maart 2025 - Tweede poging
 
