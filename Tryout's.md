@@ -24,7 +24,11 @@ Vandaag ben ik begonnen met een nieuwe mindset & met de ervaringen van de dag er
 
 <img width="535" alt="Scherm­afbeelding 2025-03-04 om 14 39 40" src="https://github.com/user-attachments/assets/885774b7-4b96-4ff2-986d-4a1f10c76f93" />
 
-Er zat een breaking points in the responsiveness op de grootte van 450 dus die heb ik opgelost door nog een stukje code toe te voegen. 
+Er zat een breaking points in the responsiveness op de grootte van 450 
+dus die heb ik opgelost door nog een stukje code toe te voegen. 
+
+
+
 <img width="373" alt="Scherm­afbeelding 2025-03-04 om 14 38 41" src="https://github.com/user-attachments/assets/7ea569bd-59a3-441a-84b7-77b22115d462" />
 
 
