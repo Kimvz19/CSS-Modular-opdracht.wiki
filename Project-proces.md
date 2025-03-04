@@ -1,3 +1,3 @@
-** Working out my project
+Working out my project
 
 ***
