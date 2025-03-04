@@ -2,6 +2,6 @@
 
 ***
 
-**Font die ik ga gebruiken**
+**Font Pixelify**
 
 * https://fonts.google.com/selection/embed
