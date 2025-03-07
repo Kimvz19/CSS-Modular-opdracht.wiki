@@ -9,7 +9,7 @@ Ik heb uitgeschreven wat mijn doel is voor :
 * Pixel art
 
 
-<img width="939" alt="Scherm­afbeelding 2025-03-07 om 10 33 21" src="https://github.com/user-attachments/assets/b107d673-a0cc-4722-b6fc-dedb959c2bb9" />
+<img width="400" alt="Scherm­afbeelding 2025-03-07 om 10 33 21" src="https://github.com/user-attachments/assets/b107d673-a0cc-4722-b6fc-dedb959c2bb9" />
 
 
 ## 7 maart 
