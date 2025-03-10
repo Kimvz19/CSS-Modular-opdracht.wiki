@@ -31,5 +31,7 @@ dus die heb ik opgelost door nog een stukje code toe te voegen.
 
 <img width="373" alt="Scherm­afbeelding 2025-03-04 om 14 38 41" src="https://github.com/user-attachments/assets/7ea569bd-59a3-441a-84b7-77b22115d462" />
 
-
+---
+Making pixel art
+https://pixelartcss.com/
 
