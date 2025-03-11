@@ -35,4 +35,5 @@ Ik heb lang geworsteld met de L-button & R-button, omdat de nesting niet goed wa
 Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wil ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
 
 
+<img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 42 18" src="https://github.com/user-attachments/assets/ab7975e5-fe1a-4c70-b9e5-ee9a0236d5eb" />
 
