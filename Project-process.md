@@ -16,12 +16,18 @@ Samen zijn we de basis van de Nintendo gaan opstellen : https://codepen.io/kimvz
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 35 33" src="https://github.com/user-attachments/assets/5972aca4-d31c-4c98-9c47-30b409ce13ff" />
 
-<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 34" src="https://github.com/user-attachments/assets/3f1c027e-6a65-4fde-b726-b79728b2be8f" />
 
 ---
 
-<img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
-<img width="878" alt="Scherm­afbeelding 2025-03-11 om 09 36 27" src="https://github.com/user-attachments/assets/53e9e47f-f16b-4b53-b1e2-54d181d2531d" />
+Ik heb toen de code uit de codepen verwerkt in de code die ik ervoor al had opgesteld. Wat heb ik 10 maart toegevoegd:
+* het scherm
+* L-button & R-button
+
+Ik heb lang geworsteld met de L-button & R-button, omdat de nesting niet goed was waardoor de items niet op de juiste plek bleven staan. Doordat ik de nesting goed heb gedaan met Sanne, kan ik verder aan het werk om de button te stylen en de plaatsen op het object.
+
+<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
+<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 27" src="https://github.com/user-attachments/assets/53e9e47f-f16b-4b53-b1e2-54d181d2531d" />
+<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 34" src="https://github.com/user-attachments/assets/3f1c027e-6a65-4fde-b726-b79728b2be8f" />
 
 
 
