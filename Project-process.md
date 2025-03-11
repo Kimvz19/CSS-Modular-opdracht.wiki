@@ -8,5 +8,13 @@ Font Pixelify Sans toegevoegd (1 van de voorwaarden), & de bovenste 2 buttons to
 <img width="400" alt="Scherm­afbeelding 2025-03-04 om 14 41 48" src="https://github.com/user-attachments/assets/cdcd6ff3-bbb2-4cba-b2bb-d329519bc213" />
 <img width="366" alt="Scherm­afbeelding 2025-03-04 om 14 43 35" src="https://github.com/user-attachments/assets/ddd16bf9-799a-4c9b-ad55-70b3e2cd8402" />
 
+---
+Er was een probleem: mijn nesting was niet goed, na zelf wat pogingen te hebben gedaan, heb ik uiteindelijk hulp gevraagd aan Sanne. 
+Samen zijn we de basis van de Nintendo gaan opstellen : https://codepen.io/kimvz/pen/ByadGpQ 
+
+<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 35 23" src="https://github.com/user-attachments/assets/17b9ace0-740f-4815-9a53-3e4291f99d0d" />
+<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 35 33" src="https://github.com/user-attachments/assets/5972aca4-d31c-4c98-9c47-30b409ce13ff" />
+
+
 
 
