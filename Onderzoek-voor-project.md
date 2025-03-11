@@ -16,6 +16,6 @@ https://codeburst.io/mario-kart-css-7572bd2ce608
 
 In deze chat heb ik gevraagd aan chat of het mij de basics van deze 2 styling elementen kan uitleggen. Ik wil voor mijn Nintendo styling van de buttons gebruik maken van deze 2 elementen. Nu heb ik meer kennis over wat mogelijk is en kan ik ze gaan gebruiken. Natuurlijk heb ik niet alleen chat gebruikt, eerst gebruik ik MDN!
 
-https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
-https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio
-https://chatgpt.com/share/67cffe34-3e24-8000-8c4a-649a9b71ab7f
+* https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
+* https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio
+* https://chatgpt.com/share/67cffe34-3e24-8000-8c4a-649a9b71ab7f
