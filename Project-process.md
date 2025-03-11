@@ -27,7 +27,7 @@ Ik heb lang geworsteld met de L-button & R-button, omdat de nesting niet goed wa
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 27" src="https://github.com/user-attachments/assets/53e9e47f-f16b-4b53-b1e2-54d181d2531d" />
-<img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 34" src="https://github.com/user-attachments/assets/3f1c027e-6a65-4fde-b726-b79728b2be8f" />
+<img width= "200" alt="Scherm­afbeelding 2025-03-11 om 09 36 34" src="https://github.com/user-attachments/assets/3f1c027e-6a65-4fde-b726-b79728b2be8f" />
 
 
 
