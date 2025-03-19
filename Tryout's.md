@@ -35,7 +35,17 @@ dus die heb ik opgelost door nog een stukje code toe te voegen.
 
 <details>
 <summary>Basis Nintendo</summary>
-Op ... datum heb ik om hulp gevraagd bij Sanne.
+Op 9 maart heb ik om hulp gevraagd bij Sanne met het opzetten van de basis van de Nintendo. Ik had problemen met het opzetten van juiste Html code omdat ik wilde buttons gebruiken. Maar op een 1 of andere manier had kon ik geen sections gebruiken omdat ik dan section had die ik niet gebruikte, niet bij nadenkende dat ik die op display:none; kon zetten. Daarnaast vond ik het lastig om te werken met vh & vw te werken, omdat het niet helemaal lekker liep bij de responsiveness. Voor responsiveness gebruikte ik altijd @media (min-width: ...), maar Sanne kwam met een andere oplossing : orientation: landscape en 
+<br>
+<br>
+Dit is de html opzet van alleen de basis van de nintendo. Ik heb bij de huidige code een section erbij geplakt omdat als het formaat op het grootst is, wil ik dat er een bovenkant bijkomt als de "echte oude versie" van de nintendo. 
+
+info over orientation : https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 37 36" src="https://github.com/user-attachments/assets/4984805c-f5f0-4465-8cf5-a11cc75e61c3" />
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 39 09" src="https://github.com/user-attachments/assets/46c65ea3-ddb4-48c1-94fc-87c949ddad5a" />
+
 </details>
 
 ***
