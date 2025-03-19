@@ -1,7 +1,7 @@
 ### Bronnenlijst
 
 
-***Font Pixelify***
+***Font Pixelify van Google ***
 * https://fonts.google.com/selection/embed
 
 ***Code pens & Workshops***
