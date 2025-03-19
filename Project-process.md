@@ -192,6 +192,10 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 
 <details>
 <summary> probleem met images </summary>
+Na alle aanpassingen ben ik de website url op Github gaan controleren. Ik schrok toen ik zag dat alle images niet te zien waren! Ik wist wel meteen waardoor het kwam, want ik had een in de url een / voor het mapje gezet. Heel stom, want in Github herkend de image dan niet meer als de nesting anders is dan vscode. Ik heb dit aangepast en toen deden images het meteen. Ook fijn dat ik de images als custom properties had geschreven want dan hoefde ik niet alle code langs om te checken, scheelt weer tijd en werk :)
+
+<img width="1200" alt="Scherm­afbeelding 2025-03-19 om 10 48 44" src="https://github.com/user-attachments/assets/d51e76c4-1e70-40cf-adf2-b788f4029907" />
+
 </details>
 
 <details>
