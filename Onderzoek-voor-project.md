@@ -60,11 +60,10 @@ Daarnaast heb ik ook nog online wat bronnen opgezocht om er meer over te leren
 
 <img width="500" alt="Scherm­afbeelding 2025-03-19 om 14 18 40" src="https://github.com/user-attachments/assets/61c8fec5-296e-4c3f-95aa-bcb5ebcb6706" />
 
-<img width="1100" alt="Scherm­afbeelding 2025-03-19 om 14 16 57" src="https://github.com/user-attachments/assets/f5a4e751-b97b-4b36-83cf-f4667d57708d" />
-
 ---
 
 ## Aspect-ratio
+
 
 ---
 
@@ -81,6 +80,13 @@ Daarnaast heb ik ook nog online wat bronnen opgezocht om er meer over te leren
 ---
 
 ## Positon
+Met position heb ik een haat liefde relatie gehad. Ik heb er veel mee geoefend en zeker gebruikt in mijn project
+* https://developer.mozilla.org/en-US/docs/Web/CSS/position
+
+<img width="619" alt="Scherm­afbeelding 2025-03-19 om 14 21 05" src="https://github.com/user-attachments/assets/3726e22f-0af7-428b-ab5f-11803e178aac" />
+
+<img width="734" alt="Scherm­afbeelding 2025-03-19 om 14 19 58" src="https://github.com/user-attachments/assets/f09752ad-7d1f-4ddc-8788-11748c5780ac" />
+
 
 ---
 
