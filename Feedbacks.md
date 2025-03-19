@@ -1,6 +1,5 @@
 ## 28 februari - 1ste gesprek 
 Eerste feedback moment van dit project, als eerst moest ik mijn wiki opmaken van dit project. Wat zijn je doelen voor dit project? Hoe ga je het aanpakken? Ik heb dit na het feedbackmoment toegevoegd. Voor bronnenlijst is het belangrijk dat er word vermeld waarvoor je het hebt gebruikt en wanneer en welk stukje code. Ik kreeg wel positieve feedback over mijn idee van project. Het was een leuk idee en nog niemand in de klas deed het!
-
 <br>
 <br>
 Ik heb uitgeschreven wat mijn doel is voor : 
