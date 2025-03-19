@@ -67,7 +67,9 @@ Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die 
 ---
 ## Kirby pixel art & animatie  
 
-Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wil ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
+Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wilde ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
+Uiteindelijk heb ik er toch voor gekozen om mijn pixel kirby niet op de website te zetten. Ik had de kirby pixel art te groot gemaakt en het leidde te veel af van het console, namelijk de nintendo. Wel heb ik veel geleerd van het proces van het maken van de kirby
+
 
 
 <img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 42 18" src="https://github.com/user-attachments/assets/ab7975e5-fe1a-4c70-b9e5-ee9a0236d5eb" />
