@@ -170,13 +170,17 @@ Ik heb deze optie toegevoegd nadat Sanne zei dat hij het niet roze genoeg vond. 
 ***
 
 ## Animaties
+Een nintendo werkt alleen als er iets gebeurd als je op de buttons klikt, dus ik heb animaties gemaakt voor de buttons.
+Dit is de eerste keer dat ik een animatie maak voor een button, dus het was wel een try, error, try again proces, maar het is gelukt. Ik heb verschillende voorbeelden bekeken, op MDN opgezocht wat je er allemaal bij moet zetten en ben uiteindelijk op een paar animaties uitgekomen.
 
-<details>
-<summary> Onderzoek: hoe werkt het? </summary>
-</details>
+<img width="321" alt="Scherm­afbeelding 2025-03-19 om 14 04 04" src="https://github.com/user-attachments/assets/9e09039c-24f3-4001-a60d-a5b33550caed" />
 
 <details>
 <summary> Wat vond ik moeilijk? </summary>
+Wat ik moeilijk vond aan animaties is dat je per 0% - 100% moet bepalen wat er gebeurd. Wil je smooth animaties? Je moet alles zelf bepalen en als je nog nooit animaties hebt gemaakt, is dit wel een beetje overweldigend. Ook het linken van de juiste selectors was ook een dingetje, want op een gegeven moment ging de hele Nintendo spinnen, dus moest ik alles weer uit elkaar trekken om te kijken waar het foutje zat.
+
+<img width="894" alt="Scherm­afbeelding 2025-03-19 om 14 05 53" src="https://github.com/user-attachments/assets/09b4f102-019d-4ba9-b33e-ca493d9cbaf7" />
+
 </details>
 
 ***
