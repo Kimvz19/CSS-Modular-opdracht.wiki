@@ -117,7 +117,7 @@ Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moes
 
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 12 52 45" src="https://github.com/user-attachments/assets/7eb65ae2-50ae-4de1-9fd0-b534f1e9d4e0" />
 
-<img width="300" alt="Scherm­afbeelding 2025-03-18 om 10 03 48" src="https://github.com/user-attachments/assets/c7dc6310-4048-4d7c-876b-151b12650fee" />
+<img width="450" alt="Scherm­afbeelding 2025-03-18 om 10 03 48" src="https://github.com/user-attachments/assets/c7dc6310-4048-4d7c-876b-151b12650fee" />
 
 <img width="303" alt="Scherm­afbeelding 2025-03-19 om 12 53 26" src="https://github.com/user-attachments/assets/6d2ab13a-f230-46f4-92af-b511efaa004b" />
 
