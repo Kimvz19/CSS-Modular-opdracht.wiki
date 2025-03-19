@@ -50,4 +50,6 @@ Project opdracht 1 : Creating a Modular control panel
 # Conclusie eindproject
 Ik ben dit eindproject gestart met weinig voorkennis voor creaties maken in CSS. Voor school had ik wel is een website moeten maken, maar nooit zonder classes, id's of javascript. Tijdens dit project heb ik veel geleerd over het gebruik van html en css, over het gebruik van selectors, grid , container queries en nog veel meer. 
 
-Ik heb al mijn plannen voor dit project kunnen uitwerken! Daar ben ik echt super trots op aangezien het niet kwam aanwaaien. Ik heb veel workshops gevolgd, aantekeningen gemaakt, vragen gesteld, feedback verwerkt, hulp gevraagd aan andere leerlingen en vooral geëxperimenteerd. 
+Ik heb al mijn plannen voor dit project kunnen uitwerken! Daar ben ik echt super trots op aangezien het niet kwam aanwaaien. Ik heb veel workshops gevolgd, aantekeningen gemaakt, vragen gesteld, feedback verwerkt, hulp gevraagd aan andere leerlingen en vooral geëxperimenteerd.
+ 
+<img width="1000" alt="Scherm­afbeelding 2025-03-19 om 10 56 06" src="https://github.com/user-attachments/assets/a4645e95-57af-4768-b065-1fe086240c1f" />
