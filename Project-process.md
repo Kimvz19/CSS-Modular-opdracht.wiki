@@ -1,4 +1,15 @@
 ## Basis nintendo
+
+Op 9 maart heb ik om hulp gevraagd bij Sanne met het opzetten van de basis van de Nintendo. Ik had problemen met het opzetten van juiste Html code omdat ik wilde buttons gebruiken. Maar op een 1 of andere manier had kon ik geen sections gebruiken omdat ik dan section had die ik niet gebruikte, niet bij nadenkende dat ik die op display:none; kon zetten. Daarnaast vond ik het lastig om te werken met vh & vw te werken, omdat het niet helemaal lekker liep bij de responsiveness. Voor responsiveness gebruikte ik altijd @media (min-width: ...), maar Sanne kwam met een andere oplossing : orientation: landscape en portrait. 
+<br>
+<br>
+Dit is de html opzet van alleen de basis van de nintendo. Ik heb bij de huidige code een section erbij geplakt omdat als het formaat op het grootst is, wil ik dat er een bovenkant bijkomt als de "echte oude versie" van de nintendo.  
+
+info over orientation : https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 37 36" src="https://github.com/user-attachments/assets/4984805c-f5f0-4465-8cf5-a11cc75e61c3" />
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 39 09" src="https://github.com/user-attachments/assets/46c65ea3-ddb4-48c1-94fc-87c949ddad5a" />
 ### 1ste & 2 poging Nintendo basis 
 ***
 <details>
@@ -17,8 +28,8 @@ Ik vond het maken in Vscode met css wel minder fijn werken, dus ben ik overgesta
 Deze poging ging iets beter. Het is mij gelukt om de divjes achter een div te zetten, werken met position: absolute; en positon:relative; moet ik nog leren want heb ik dit nooit gebruikt in desigsn. 
 
 <img width="1215" alt="Scherm­afbeelding 2025-03-03 om 15 55 12" src="https://github.com/user-attachments/assets/33c5f392-9f33-4f3b-8e6a-82d370e4e459" />
-
 </details>
+
 <details>
 <summary> 4 maart 2025</summary>
 Vandaag ben ik begonnen met een nieuwe mindset & met de ervaringen van de dag ervoor. Het is mij gelukt om de eerste 2 button te stylen + responsive te maken. Maar toen ik de 2 button daarboven ging toevoegen, en later de responsiveness ging bekijken van iphone SE schrok ik! Het loopt nog steeds niet goed!!!
@@ -31,22 +42,6 @@ Er zat een breaking points in the responsiveness op de grootte van 450
 dus die heb ik opgelost door nog een stukje code toe te voegen. 
 
 <img width="373" alt="Scherm­afbeelding 2025-03-04 om 14 38 41" src="https://github.com/user-attachments/assets/7ea569bd-59a3-441a-84b7-77b22115d462" />
-
-</details>
-
-<details>
-<summary>Basis Nintendo</summary>
-Op 9 maart heb ik om hulp gevraagd bij Sanne met het opzetten van de basis van de Nintendo. Ik had problemen met het opzetten van juiste Html code omdat ik wilde buttons gebruiken. Maar op een 1 of andere manier had kon ik geen sections gebruiken omdat ik dan section had die ik niet gebruikte, niet bij nadenkende dat ik die op display:none; kon zetten. Daarnaast vond ik het lastig om te werken met vh & vw te werken, omdat het niet helemaal lekker liep bij de responsiveness. Voor responsiveness gebruikte ik altijd @media (min-width: ...), maar Sanne kwam met een andere oplossing : orientation: landscape en portrait. 
-<br>
-<br>
-Dit is de html opzet van alleen de basis van de nintendo. Ik heb bij de huidige code een section erbij geplakt omdat als het formaat op het grootst is, wil ik dat er een bovenkant bijkomt als de "echte oude versie" van de nintendo.  
-
-info over orientation : https://developer.mozilla.org/en-US/docs/Web/CSS/@media/orientation
-
-<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 37 36" src="https://github.com/user-attachments/assets/4984805c-f5f0-4465-8cf5-a11cc75e61c3" />
-
-<img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 39 09" src="https://github.com/user-attachments/assets/46c65ea3-ddb4-48c1-94fc-87c949ddad5a" />
-
 </details>
 
 <img width="900" alt="Scherm­afbeelding 2025-03-04 om 13 22 19" src="https://github.com/user-attachments/assets/9a1ab28c-56f8-4f39-be91-de44399502ff" />
