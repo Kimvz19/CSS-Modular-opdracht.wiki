@@ -72,14 +72,23 @@ Aspect-ratio is echt mijn favoriete element om mee te werken. Het schaalt fijn m
 ---
 
 ## Clip-paths
+Ik heb de clip-path maker vaak gebruikt in mijn project. Ik begrijp nu ook de punten die de maker zelf aanpast. 
+
+* https://bennettfeely.com/clippy/
+* https://developer.mozilla.org/en-US/docs/Web/CSS/clip-path
+
+<img width="758" alt="Scherm­afbeelding 2025-03-19 om 14 26 09" src="https://github.com/user-attachments/assets/4b769061-5e96-4e40-8832-ebde477c0878" />
 
 ---
 
 ## Nesting
 
+
 ---
 
 ## ::after & ::before
+Dit is de uitvinding van de eeuw. Ik heb dit element gebruikt voor Kirby. De content: "" ; kan je niet invullen maar je kunt nog wel de ::after of :before gebruiken. Je hebt ook ::active of ::focus.
+<img width="1089" alt="Scherm­afbeelding 2025-03-19 om 14 26 54" src="https://github.com/user-attachments/assets/a8c13e4d-f3c9-47e5-a44a-bf44751a572b" />
 
 ---
 
