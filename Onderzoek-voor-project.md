@@ -14,6 +14,6 @@ In deze chat heb ik gevraagd aan chat of het mij de basics van deze 2 styling el
 
 * https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow
 * https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio
-* https://chatgpt.com/share/67cffe34-3e24-8000-8c4a-6
+* https://chatgpt.com/share/67da87d7-d26c-8000-a12d-2381554e267a
 
 <img width="818" alt="Scherm­afbeelding 2025-03-11 om 10 15 33" src="https://github.com/user-attachments/assets/bca5f974-c3f1-48c9-bf0c-62cfa2039a7b" />
