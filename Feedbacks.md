@@ -13,4 +13,9 @@ Ik heb uitgeschreven wat mijn doel is voor :
 
 
 ## 7 maart 
-Tweede feedbackmoment 
+Tweede feedback moment van dit project, bij dit gesprek ging het vooral over hoe ver ben je nu? Loop je tegen dingen aan? Gaat het zoals je wilt? Tijdens het gesprek heb ik laten zien dat ik bezig was met het opzetten van de basis van de Nintendo. Ik had toen ook 2 buttons toegevoegd, L-button & R-button. Deze daarentegen had ik met margin gepositioneerd. Dit was niet goed, ook was mijn html code niet goed genest en niet goed opgemaakt waardoor het stijlen erg moeilijk werd! Dit moest anders dus eigenlijk moet de structuur van mijn html helemaal anders. Maar door de eerste poging had ik wel al een deel van de basic styling kunnen opmaken.
+
+
+
+## 14 maart 
+Derde feedbackmoment 
