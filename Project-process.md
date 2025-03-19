@@ -174,12 +174,26 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 ***
 
 ## Extra's styling
+
 <details>
-<summary> Background </summary>
+<summary> Achtergrond image vergroten </summary>
+Dit is de foto die ik heb gebruikt als achtergrond voor mijn website. De oorspronkelijke image was kleiner en korter. Samen met Stijn hebben wij in photoshop de image vergroot en de bloemen wegge-edit! 
+
+<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 36" src="https://github.com/user-attachments/assets/3395e59d-89ee-46b4-93f9-7561affa4ce5" />
+
+<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 44" src="https://github.com/user-attachments/assets/fecab6d6-6cb7-4192-9436-7c5fad632a46" />
+
 </details>
 
 <details>
 <summary> Titel extra stijlen </summary>
+Voor de fonts had ik pixelsans gebruikt aangezien de style van mijn website op pixel art gebaseerd is. Om de titel interessanter te maken, heb ik h1 een animatie gegeven zodat het meer opvalt en in roze natuurlijk!
+
+<img width="591" alt="Scherm­afbeelding 2025-03-19 om 13 55 13" src="https://github.com/user-attachments/assets/089b03a8-1b71-4e12-838a-685b4550b2df" />
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 13 55 30" src="https://github.com/user-attachments/assets/0a0729c1-8f03-44c2-9b15-b28cbcd4ca7e" />
+
+<img width="988" alt="Scherm­afbeelding 2025-03-18 om 20 40 12" src="https://github.com/user-attachments/assets/e0685e4c-02ba-43ab-8212-8482ba6f798e" />
 </details>
 
 <details>
@@ -195,16 +209,6 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 Na alle aanpassingen ben ik de website url op Github gaan controleren. Ik schrok toen ik zag dat alle images niet te zien waren! Ik wist wel meteen waardoor het kwam, want ik had een in de url een / voor het mapje gezet. Heel stom, want in Github herkend de image dan niet meer als de nesting anders is dan vscode. Ik heb dit aangepast en toen deden images het meteen. Ook fijn dat ik de images als custom properties had geschreven want dan hoefde ik niet alle code langs om te checken, scheelt weer tijd en werk :)
 
 <img width="1200" alt="Scherm­afbeelding 2025-03-19 om 10 48 44" src="https://github.com/user-attachments/assets/d51e76c4-1e70-40cf-adf2-b788f4029907" />
-
-</details>
-
-<details>
-<summary> Achtergrond image vergroten </summary>
-Dit is de foto die ik heb gebruikt als achtergrond voor mijn website. De oorspronkelijke image was kleiner en korter. Samen met Stijn hebben wij in photoshop de image vergroot en de bloemen wegge-edit! 
-
-<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 36" src="https://github.com/user-attachments/assets/3395e59d-89ee-46b4-93f9-7561affa4ce5" />
-
-<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 44" src="https://github.com/user-attachments/assets/fecab6d6-6cb7-4192-9436-7c5fad632a46" />
 
 </details>
  
