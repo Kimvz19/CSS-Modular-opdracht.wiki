@@ -84,7 +84,7 @@ Codepen eigen gemaakte Kirby : https://codepen.io/kimvz/pen/qEBorZM
 
 Vanaf het begin van het project wist ik dat het stylen en de plaatsing van de buttons het moeilijkste zou vinden. Ik heb nooit gewerkt met position:absolute of relative, right, left enzv. , ook heb ik nooit button moeten stijlen als console buttons met ::before, ::after, box-shadows of met gradients. Dit was allemaal voor mij erg nieuw, maar dat houdt niet in dat ik het niet leuk vond om te doen. Wel heeft het mij veel tijd en concentratie gekost!🥲
 
-<img width="400" alt="Scherm­afbeelding 2025-03-19 om 12 46 59" src="https://github.com/user-attachments/assets/935160fd-bb73-4a94-bd00-4fff410e8402" />
+<img width="350" alt="Scherm­afbeelding 2025-03-19 om 12 46 59" src="https://github.com/user-attachments/assets/935160fd-bb73-4a94-bd00-4fff410e8402" />
 
 <img width="500" alt="Scherm­afbeelding 2025-03-16 om 09 42 27" src="https://github.com/user-attachments/assets/37012e21-3dda-4541-83b4-e80a74280c67" />
 
