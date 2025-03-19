@@ -10,7 +10,10 @@ info over orientation : https://developer.mozilla.org/en-US/docs/Web/CSS/@media/
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 37 36" src="https://github.com/user-attachments/assets/4984805c-f5f0-4465-8cf5-a11cc75e61c3" />
 
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 39 09" src="https://github.com/user-attachments/assets/46c65ea3-ddb4-48c1-94fc-87c949ddad5a" />
+***
+
 ### 1ste & 2 poging Nintendo basis 
+
 ***
 <details>
 <summary>3 maart 2025 </summary>
