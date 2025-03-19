@@ -156,6 +156,14 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 
 <details>
 <summary> Choose color - option </summary>
+Ik heb deze optie toegevoegd nadat Sanne zei dat hij het niet roze genoeg vond. Vroeger plakte ik altijd stickers op mijn "oude" nintendo, dus ik had bedacht om een sticker optie toe te voegen. Ik heb een achtergrond gemaakt met pixelstickers erop. Als je op de radio button "stickers" klikt verandert de kleur van de nintendo in de image met stickers!
+
+<img width="150" alt="backgroundStickers" src="https://github.com/user-attachments/assets/0e6cc505-9cf0-4a80-a33f-506b2b85401b" />
+
+<img width="370" alt="Scherm­afbeelding 2025-03-19 om 14 01 00" src="https://github.com/user-attachments/assets/4fe4535b-8202-4eca-9255-193f01ece257" />
+
+<img width="271" alt="Scherm­afbeelding 2025-03-19 om 14 00 11" src="https://github.com/user-attachments/assets/f00aeb7d-d250-4d3d-a893-39c4dc1a8d17" />
+
 </details>
 
 
