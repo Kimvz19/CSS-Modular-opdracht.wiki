@@ -5,14 +5,13 @@
 * https://fonts.google.com/selection/embed
 
 ***Code pens & Workshops***
-* https://codepen.io/kimvz/pen/vEYeXMd
-* https://codepen.io/kimvz/pen/mydBrXq
-* https://codepen.io/kimvz/pen/OPJxXKj
+* https://codepen.io/kimvz/pen/vEYeXMd > workshop container queries 
+* https://codepen.io/kimvz/pen/mydBrXq > workshop cQ & grid 
+* https://codepen.io/kimvz/pen/OPJxXKj > button try out
 * https://codepen.io/kimvz/pen/ByadGpQ > samen met Sanne geschreven
-* https://codepen.io/kimvz/pen/NPWvLpO
-* https://codepen.io/kimvz/pen/NPWpdLm
-* https://codepen.io/kimvz/pen/QwWpdVX
-
+* https://codepen.io/kimvz/pen/NPWvLpO > workshop grid 
+* https://codepen.io/kimvz/pen/NPWpdLm > workshop gradients 
+* https://codepen.io/kimvz/pen/QwWpdVX > workshop gradients & animatie 
 
 ***Container queries***
 * https://developer.mozilla.org/en-US/blog/getting-started-with-css-container-queries/
