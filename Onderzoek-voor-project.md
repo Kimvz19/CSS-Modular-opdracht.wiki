@@ -27,27 +27,51 @@ bron van voorbeeld code : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_c
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 11 06 16" src="https://github.com/user-attachments/assets/2277cd8b-d99a-497a-b945-05eb41f70f1e" />
 
 <img width="250" alt="Scherm­afbeelding 2025-03-19 om 11 05 10" src="https://github.com/user-attachments/assets/82df3e43-4c13-47b5-8b7e-fa8d72064cd4" />
+
 ---
+
 ## Keyframes
+jdjf
+
 ---
+
 ## Animaties
 > animate-easing
+
 ---
+
 ## Box-shadows
+
 ---
+
 ## Container queries
+
 ---
+
 ## Grid
+
 ---
+
 ## Aspect-ratio
+
 ---
+
 ## Clip-paths
+
 ---
+
 ## Nesting
+
 ---
+
 ## ::after & ::before
+
 ---
+
 ## Positon
+
 ---
+
 ## Border-radius
+
 ---
