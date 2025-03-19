@@ -82,7 +82,9 @@ Ik heb de clip-path maker vaak gebruikt in mijn project. Ik begrijp nu ook de pu
 ---
 
 ## Nesting
+Is nog niet toegevoegd in alle browsers, maar is wel heel handig om je code overzichtelijk te maken en het scheelt selectors schrijven.
 
+<img width="485" alt="Scherm­afbeelding 2025-03-19 om 14 31 07" src="https://github.com/user-attachments/assets/071b0517-d1d1-414e-b377-14ceba339727" />
 
 ---
 
