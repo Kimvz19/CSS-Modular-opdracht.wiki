@@ -65,7 +65,7 @@ Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die 
 <img width= "200" alt="Scherm­afbeelding 2025-03-11 om 09 36 34" src="https://github.com/user-attachments/assets/3f1c027e-6a65-4fde-b726-b79728b2be8f" />
 
 ---
-### Kirby maken 
+## Kirby pixel art & animatie  
 
 Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wil ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
 
@@ -77,4 +77,25 @@ Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb no
 
 ***
 
-### Buttons maken 
+## Buttons & plaatsing 
+
+***
+
+## Nesting & container queries
+
+***
+
+## Form & inputvelden
+
+***
+
+## Animaties
+
+***
+
+## Extra's styling
+
+***
+
+## Final touches  
+ 
