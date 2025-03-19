@@ -29,4 +29,8 @@ Na het opzetten van de structuur ben ik hierop verder gaan bouwen! En het ging a
 
 
 ## 14 maart 
-Derde feedbackmoment 
+Derde feedback moment van dit project, ik heb deze week veel progressie gemaakt. Ik heb veel experimentjes gedaan met het maken van buttons, animatie maken van kirby in pixel art, font met pixel style toevoegen, basis styling op de nintendo, screen van de nintendo toevoegen. Mijn grootste doel was om de basis van de nintendo neer te zetten. De buttons hadden nog geen styling en het was ver van af, maar de basis html en de nintendo stond! Dit gesprek ging meer over: Weet je wat de voorwaarden zijn van de project? Wat ga je nog doen? Heb je nog hulp nodig? Er is namelijk nog 1 week om aan het project dus het is wel hard doorwerken!!!
+
+
+
+
