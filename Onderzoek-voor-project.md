@@ -45,6 +45,9 @@ In de introductie week van de eindprojecten had ik als onderwerp Scroll-animatie
 
 ## Box-shadows
 
+Voor box-shadows heb ik veel gebruik gemaakt van de optie in chrome om met een pijltje de waarden van je box-shadows aan te passen. Ik heb dan op een blaadje de nieuwe waarden of uit de inspector gekopieerd en de code verandert. Ik vond het lastig om de code van te voren te schrijven.
+
+<img width="921" alt="Scherm­afbeelding 2025-03-18 om 10 03 48" src="https://github.com/user-attachments/assets/ef0b0063-7844-45e7-b3f3-4a34bd789353" />
 
 ---
 
