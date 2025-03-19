@@ -51,11 +51,16 @@ Voor box-shadows heb ik veel gebruik gemaakt van de optie in chrome om met een p
 
 ---
 
-## Container queries
+## Grid & Container queries
+Voor grid & container queries heb ik workshops gevolgd en daarom heb ik het kunnen gebruiken in mijn project!
+Daarnaast heb ik ook nog online wat bronnen opgezocht om er meer over te leren
 
----
+* https://developer.mozilla.org/en-US/docs/Web/CSS/grid
+* https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries
 
-## Grid
+<img width="500" alt="Scherm­afbeelding 2025-03-19 om 14 18 40" src="https://github.com/user-attachments/assets/61c8fec5-296e-4c3f-95aa-bcb5ebcb6706" />
+
+<img width="1100" alt="Scherm­afbeelding 2025-03-19 om 14 16 57" src="https://github.com/user-attachments/assets/f5a4e751-b97b-4b36-83cf-f4667d57708d" />
 
 ---
 
