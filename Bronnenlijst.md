@@ -15,6 +15,7 @@
 * https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius
 * https://bennettfeely.com/clippy/
 * https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties
+* https://codepen.io/shooft/pen/wBvqrQM
 
 ***Animaties / inspo***
 * https://codepen.io/shooft/pen/RwoGVBp
