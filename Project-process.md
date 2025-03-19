@@ -45,18 +45,15 @@ Er zat een breaking points in the responsiveness op de grootte van 450
 dus die heb ik opgelost door nog een stukje code toe te voegen. 
 
 <img width="373" alt="Scherm­afbeelding 2025-03-04 om 14 38 41" src="https://github.com/user-attachments/assets/7ea569bd-59a3-441a-84b7-77b22115d462" />
-</details>
 
 <img width="900" alt="Scherm­afbeelding 2025-03-04 om 13 22 19" src="https://github.com/user-attachments/assets/9a1ab28c-56f8-4f39-be91-de44399502ff" />
 
 <img width="366" alt="Scherm­afbeelding 2025-03-04 om 14 43 35" src="https://github.com/user-attachments/assets/ddd16bf9-799a-4c9b-ad55-70b3e2cd8402" />
 
-Er was een probleem: mijn nesting was niet goed, na zelf wat pogingen te hebben gedaan, heb ik uiteindelijk hulp gevraagd aan Sanne. 
-Samen zijn we de basis van de Nintendo gaan opstellen : https://codepen.io/kimvz/pen/ByadGpQ 
-
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 35 23" src="https://github.com/user-attachments/assets/17b9ace0-740f-4815-9a53-3e4291f99d0d" />
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 35 33" src="https://github.com/user-attachments/assets/5972aca4-d31c-4c98-9c47-30b409ce13ff" />
+</details>
 
 ---
 
@@ -64,7 +61,6 @@ Ik heb toen de code uit de codepen verwerkt in de code die ik ervoor al had opge
 * het scherm
 * L-button & R-button
 
-Ik heb lang geworsteld met de L-button & R-button, omdat de nesting niet goed was waardoor de items niet op de juiste plek bleven staan. Doordat ik de nesting goed heb gedaan met Sanne, kan ik verder aan het werk om de button te stylen en de plaatsen op het object.
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 27" src="https://github.com/user-attachments/assets/53e9e47f-f16b-4b53-b1e2-54d181d2531d" />
