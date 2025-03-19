@@ -4,5 +4,11 @@
 ***Font Pixelify***
 * https://fonts.google.com/selection/embed
 
+***Container queries***
 * https://developer.mozilla.org/en-US/blog/getting-started-with-css-container-queries/
+
+***Clamp voor text***
+* https://clamp.font-size.app/?config=eyJyb290IjoiMTYiLCJtaW5XaWR0aCI6IjMzLjQzNzVyZW0iLCJtYXhXaWR0aCI6IjkwMHB4IiwibWluRm9udFNpemUiOiIxNnB4IiwibWF4Rm9udFNpemUiOiI0OHB4In0%3D
+
+***Voorbeelden Codepens***
 
