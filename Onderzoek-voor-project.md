@@ -6,10 +6,6 @@ om mijn project beter uit te voeren.
 
 https://www.sitepoint.com/css-viewport-units-quick-start/
 
-Voorbeeld Mario van Nils
-https://codeburst.io/mario-kart-css-7572bd2ce608
-
-
 ---
 
 ## Box-shadows & aspect-ratio
