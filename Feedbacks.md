@@ -15,6 +15,7 @@ Ik heb uitgeschreven wat mijn doel is voor :
 ## 7 maart 
 Tweede feedback moment van dit project, bij dit gesprek ging het vooral over hoe ver ben je nu? Loop je tegen dingen aan? Gaat het zoals je wilt? Tijdens het gesprek heb ik laten zien dat ik bezig was met het opzetten van de basis van de Nintendo. Ik had toen ook 2 buttons toegevoegd, L-button & R-button. Deze daarentegen had ik met margin gepositioneerd. Dit was niet goed, ook was mijn html code niet goed genest en niet goed opgemaakt waardoor het stijlen erg moeilijk werd! Dit moest anders dus eigenlijk moet de structuur van mijn html helemaal anders. Maar door de eerste poging had ik wel al een deel van de basic styling kunnen opmaken.
 <br>
+<br>
 Diezelfde vrijdag heb ik nog geprobeerd om mijn html om te gooien, maar ik zat vast in mijn hoofd met hoe en wat. Het was mij niet in mijn eentje gelukt, dus heb ik maandag 9 maart om hulp gevraagd. Wij zijn samen 10 minuutjes gaan zitten, hebben een codepen aangemaakt en zijn naar de structuur gaan kijken. > https://codepen.io/kimvz/pen/ByadGpQ
 Na het opzetten van de structuur ben ik hierop verder gaan bouwen! En het ging al stukken beter en ik begreep de code ook dus dat maakte het proces stukken makkelijker. 
 
