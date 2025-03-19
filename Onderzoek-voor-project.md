@@ -63,7 +63,11 @@ Daarnaast heb ik ook nog online wat bronnen opgezocht om er meer over te leren
 ---
 
 ## Aspect-ratio
+Aspect-ratio is echt mijn favoriete element om mee te werken. Het schaalt fijn mee, het is makkelijk om te gebruiken en duidelijk. Zeker een musthave in mijn project.
 
+* https://developer.mozilla.org/en-US/docs/Web/CSS/aspect-ratio
+
+<img width="372" alt="Scherm­afbeelding 2025-03-19 om 14 24 44" src="https://github.com/user-attachments/assets/367f93ca-ec73-4282-986c-4c386aa18b35" />
 
 ---
 
