@@ -34,11 +34,15 @@
 * https://bennettfeely.com/clippy/
 * https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties
 * https://codepen.io/shooft/pen/wBvqrQM
+* https://developer.mozilla.org/en-US/docs/Web/CSS/position
+* https://www.cssmatic.com/box-shadow
 
 ***
 
 ***Animaties / inspo***
-* https://codepen.io/shooft/pen/RwoGVBp
+* https://codepen.io/shooft/pen/RwoGVBp > voorbeeld van Sanne 
+* https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
+* https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 
 ***
 
