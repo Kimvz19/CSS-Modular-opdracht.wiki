@@ -20,6 +20,10 @@ Na het opzetten van de structuur ben ik hierop verder gaan bouwen! En het ging a
 
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 09 30 41" src="https://github.com/user-attachments/assets/37df8804-6440-4942-be50-0077f22cd928" />
 
+<img width="400" alt="Scherm­afbeelding 2025-03-19 om 09 34 57" src="https://github.com/user-attachments/assets/508837bd-b13f-4d2d-951a-30573312a03e" />
+
+
+
 
 
 
