@@ -70,7 +70,6 @@ Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die 
 Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wilde ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
 Uiteindelijk heb ik er toch voor gekozen om mijn pixel kirby niet op de website te zetten. Ik had de kirby pixel art te groot gemaakt en het leidde te veel af van het console, namelijk de nintendo. Wel heb ik veel geleerd van het proces van het maken van de kirby
 
-
 ### code kirby
 bron codepen eigen gemaakte kirby : https://codepen.io/kimvz/pen/qEBorZM
 
