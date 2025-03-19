@@ -11,10 +11,10 @@ info over orientation : https://developer.mozilla.org/en-US/docs/Web/CSS/@media/
 
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 10 39 09" src="https://github.com/user-attachments/assets/46c65ea3-ddb4-48c1-94fc-87c949ddad5a" />
 
+***
 
 ### 1ste & 2 poging Nintendo basis 
 
-***
 <details>
 <summary>3 maart 2025 </summary>
 Vandaag heb ik geprobeerd om de basis van de Nintendo switch lite te maken. Dit ging alleen zo makkelijk zodat ik had gehoopt!
