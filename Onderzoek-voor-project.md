@@ -30,13 +30,14 @@ bron van voorbeeld code : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_c
 
 ---
 
-## Keyframes
-jdjf
+## Keyframes & animaties 
+In de introductie week van de eindprojecten had ik als onderwerp Scroll-animaties. Tijdens het onderzoeken had ik bronnen opgeslagen over @keyframes en animaties, wat zeker heeft geholpen. Ik heb geleerd dat je van 0% naar 100% moet kijken. De begin- & eind% kan hetzelfde zijn en vooral veel uitproberen en kijken wat er goed uitziet!
 
----
-
-## Animaties
-> animate-easing
+* https://codepen.io/kimvz/pen/QwWpdVX 
+* https://codepen.io/shooft/pen/RwoGVBp > voorbeeld van Sanne
+* https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
+* https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
+* https://developer.mozilla.org/en-US/docs/Web/CSS/animation
 
 ---
 
