@@ -10,6 +10,14 @@
 ***Clamp voor text***
 * https://clamp.font-size.app/?config=eyJyb290IjoiMTYiLCJtaW5XaWR0aCI6IjMzLjQzNzVyZW0iLCJtYXhXaWR0aCI6IjkwMHB4IiwibWluRm9udFNpemUiOiIxNnB4IiwibWF4Rm9udFNpemUiOiI0OHB4In0%3D
 
+***CSS Styling links***
+* https://css-tricks.com/the-shapes-of-css/
+* https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius
+* https://bennettfeely.com/clippy/
+
+***Animaties / inspo***
+* https://codepen.io/shooft/pen/RwoGVBp
+
 ***Voorbeelden nintendo's / inspiratie***
 * https://codepen.io/kimvz/pen/vEYJbMq
 * https://sinds1971.nl/spelenmetcss/2022-feb/stephan/index.html
