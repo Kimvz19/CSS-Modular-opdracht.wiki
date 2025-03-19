@@ -71,6 +71,8 @@ Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb no
 Uiteindelijk heb ik er toch voor gekozen om mijn pixel kirby niet op de website te zetten. Ik had de kirby pixel art te groot gemaakt en het leidde te veel af van het console, namelijk de nintendo. Wel heb ik veel geleerd van het proces van het maken van de kirby
 
 
+### code kirby
+bron codepen eigen gemaakte kirby : https://codepen.io/kimvz/pen/qEBorZM
 
 <img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 42 18" src="https://github.com/user-attachments/assets/ab7975e5-fe1a-4c70-b9e5-ee9a0236d5eb" />
 
