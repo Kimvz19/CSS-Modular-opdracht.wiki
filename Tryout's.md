@@ -33,6 +33,11 @@ dus die heb ik opgelost door nog een stukje code toe te voegen.
 
 </details>
 
+<details>
+<summary>Basis Nintendo</summary>
+Op ... datum heb ik om hulp gevraagd bij Sanne.
+</details>
+
 ***
 
 ## Pixel art
