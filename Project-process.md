@@ -70,7 +70,7 @@ Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die 
 Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wilde ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
 Uiteindelijk heb ik er toch voor gekozen om mijn pixel kirby niet op de website te zetten. Ik had de kirby pixel art te groot gemaakt en het leidde te veel af van het console, namelijk de nintendo. Wel heb ik veel geleerd van het proces van het maken van de kirby
 
-### code kirby
+### Code kirby
 bron codepen eigen gemaakte kirby : https://codepen.io/kimvz/pen/qEBorZM
 
 <img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 42 18" src="https://github.com/user-attachments/assets/ab7975e5-fe1a-4c70-b9e5-ee9a0236d5eb" />
@@ -81,6 +81,13 @@ bron codepen eigen gemaakte kirby : https://codepen.io/kimvz/pen/qEBorZM
 ***
 
 ## Buttons & plaatsing 
+
+Vanaf het begin van het project wist ik dat het stylen en de plaatsing van de buttons het moeilijkste zou vinden. Ik heb nooit gewerkt met position:absolute of relative, right, left enzv. , ook heb ik nooit button moeten stijlen als console buttons met ::before, ::after, box-shadows of met gradients. Dit was allemaal voor mij erg nieuw, maar dat houdt niet in dat ik het niet leuk vond om te doen. Wel heeft het mij veel tijd en concentratie gekost!🥲
+
+<details>
+<summary> Opzet buttons</summary>
+
+</details>
 
 ***
 
