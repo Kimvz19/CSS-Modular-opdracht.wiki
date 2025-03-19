@@ -103,12 +103,28 @@ Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zij
 
 <details>
 <summary> Styling buttons</summary>
-</details>
+<br>
+Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moest ik weer met elementen werken waar ik nog weinig kennis van had, dus ben ik maar wat dingen gaan uitproberen totdat het werkte. Was zeker niet makkelijk, maar alles kost tijd! Hier is in foto's te zien hoe het proces verliep:
 
-<details>
-<summary> Experimenten</summary>
-</details>
+<img width="126" alt="Scherm­afbeelding 2025-03-19 om 12 51 25" src="https://github.com/user-attachments/assets/c9d0bba5-5bc3-47b8-b748-7adb2d1c5fad" />
 
+<img width="155" alt="Scherm­afbeelding 2025-03-19 om 12 51 40" src="https://github.com/user-attachments/assets/7a68eb7e-85ed-4a0f-8a75-476d74427e75" />
+
+<img width="155" alt="Scherm­afbeelding 2025-03-19 om 12 51 55" src="https://github.com/user-attachments/assets/49232718-91df-417e-b93b-9af6d225ef18" />
+
+<img width="149" alt="Scherm­afbeelding 2025-03-19 om 12 52 30" src="https://github.com/user-attachments/assets/c27240f3-0a3c-4aa2-b06b-1ecb2dc50ce8" />
+
+<img width="300" alt="Scherm­afbeelding 2025-03-19 om 12 52 45" src="https://github.com/user-attachments/assets/7eb65ae2-50ae-4de1-9fd0-b534f1e9d4e0" />
+
+<img width="300" alt="Scherm­afbeelding 2025-03-18 om 10 03 48" src="https://github.com/user-attachments/assets/c7dc6310-4048-4d7c-876b-151b12650fee" />
+
+<img width="303" alt="Scherm­afbeelding 2025-03-19 om 12 53 26" src="https://github.com/user-attachments/assets/6d2ab13a-f230-46f4-92af-b511efaa004b" />
+
+
+
+
+
+</details>
 ***
 
 ## Nesting & container queries
