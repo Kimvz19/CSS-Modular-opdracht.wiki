@@ -91,5 +91,11 @@ Met position heb ik een haat liefde relatie gehad. Ik heb er veel mee geoefend e
 ---
 
 ## Border-radius
+Ik heb border-radius op meerdere plekken gebruikt in mijn website. Ook voor de richtingsknop. Dit is een border-radius met 8 values. 
+
+* https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius
+* https://9elements.com/blog/css-border-radius-can-do-that/
+
+<img width="448" alt="Scherm­afbeelding 2025-03-19 om 14 22 39" src="https://github.com/user-attachments/assets/fb97d10d-18c8-422d-859b-2f5bd79a16ca" />
 
 ---
