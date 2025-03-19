@@ -24,7 +24,7 @@ Tijdens workshop van Sanne, kwam ik erachter dat het mogelijk is om custom prope
 
 bron van voorbeeld code : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_cascading_variables/Using_CSS_custom_properties
 
-<img width="438" alt="Scherm­afbeelding 2025-03-19 om 11 06 16" src="https://github.com/user-attachments/assets/2277cd8b-d99a-497a-b945-05eb41f70f1e" />
+<img width="200" alt="Scherm­afbeelding 2025-03-19 om 11 06 16" src="https://github.com/user-attachments/assets/2277cd8b-d99a-497a-b945-05eb41f70f1e" />
 
 <img width="300" alt="Scherm­afbeelding 2025-03-19 om 11 05 10" src="https://github.com/user-attachments/assets/82df3e43-4c13-47b5-8b7e-fa8d72064cd4" />
 
