@@ -148,7 +148,9 @@ Ik heb de container query gebruikt voor de ul van de buttons. Ik merkte dat ik m
 
 <details>
 <summary> Choose backgrounds - option </summary>
-Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er alleen de forest, maar ik wilde de gebruiker meer controle geven over het design. Ik heb 1 background op checked staan als default, maar als zij voor een andere kiezen, wordt die weergegeven.
+Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er alleen de forest, maar ik wilde de gebruiker meer controle geven over het design. Ik heb 1 background op checked staan als default, maar als zij voor een andere kiezen, wordt die weergegeven. Kijk bij "onderzoeken voor project" voor meer informatie. 
+
+<img width="299" alt="Scherm­afbeelding 2025-03-19 om 13 44 42" src="https://github.com/user-attachments/assets/c5baea58-6155-4809-a23e-97867fd6a701" />
 
 </details>
 
@@ -181,7 +183,7 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 </details>
 
 <details>
-<summary> Eadio buttons customizen </summary>
+<summary> Radio buttons customizen </summary>
 </details>
 
 ***
@@ -190,5 +192,12 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 
 <details>
 <summary> probleem met images </summary>
+</details>
+
+<details>
+<summary> Achtergrond image vergroten </summary>
+![pixel-background2](https://github.com/user-attachments/assets/0b227be5-f3f6-4b0c-b6c8-cc396b453924)
+![Kirby_background2](https://github.com/user-attachments/assets/fd8d2603-e8db-4ef1-b928-5a17ad2b7dc5)
+
 </details>
  
