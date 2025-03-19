@@ -4,7 +4,7 @@ Project opdracht 1 : Creating a Modular control panel
 
 
 # Making a Nintendo Switch Lite
-<p>Voor project "CSS is the Future" ga ik een nintendo switch lite namaken als modular control panel met alleen HTHML & CSS. Tijdens dit project ga ik leren hoe het is om objecten te stylen en te animeren met CSS.</p>
+<p>Voor project "CSS is the Future" ga ik een nintendo switch lite namaken als modular control panel met alleen HTHML & CSS. Tijdens dit project ga ik leren hoe het is om objecten te maken, stylen en te animeren met CSS.</p>
 
 ![Scherm­afbeelding 2025-02-28 om 15 01 32](https://github.com/user-attachments/assets/ec833d41-a4af-40ce-ba69-764002ec02a3)
 
