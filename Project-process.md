@@ -86,26 +86,74 @@ Vanaf het begin van het project wist ik dat het stylen en de plaatsing van de bu
 
 <details>
 <summary> Opzet buttons</summary>
+</details>
 
+<details>
+<summary> Styling buttons</summary>
+</details>
+
+<details>
+<summary> Experimenten</summary>
 </details>
 
 ***
 
 ## Nesting & container queries
 
+<details>
+<summary> Onderzoek: wat is het?</summary>
+</details>
+
+<details>
+<summary> Waar ga ik het voor gebruiken?</summary>
+</details>
+
+
 ***
 
 ## Form & inputvelden
+
+<details>
+<summary> Choose backgrounds - option </summary>
+</details>
+
+<details>
+<summary> Choose color - option </summary>
+</details>
+
 
 ***
 
 ## Animaties
 
+<details>
+<summary> Onderzoek: hoe werkt het? </summary>
+</details>
+
+<details>
+<summary> Wat vond ik moeilijk? </summary>
+</details>
+
 ***
 
 ## Extra's styling
+<details>
+<summary> Background </summary>
+</details>
+
+<details>
+<summary> Titel extra stijlen </summary>
+</details>
+
+<details>
+<summary> Eadio buttons customizen </summary>
+</details>
 
 ***
 
 ## Final touches  
+
+<details>
+<summary> probleem met images </summary>
+</details>
  
