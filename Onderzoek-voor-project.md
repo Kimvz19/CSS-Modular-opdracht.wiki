@@ -34,9 +34,9 @@ bron van voorbeeld code : https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_c
 In de introductie week van de eindprojecten had ik als onderwerp Scroll-animaties. Tijdens het onderzoeken had ik bronnen opgeslagen over @keyframes en animaties, wat zeker heeft geholpen. Ik heb geleerd dat je van 0% naar 100% moet kijken. De begin- & eind% kan hetzelfde zijn en vooral veel uitproberen en kijken wat er goed uitziet!
 
 <img width="383" alt="Scherm­afbeelding 2025-03-19 om 14 11 52" src="https://github.com/user-attachments/assets/f2a0ea93-6da6-4118-a888-7dc15216bb52" />
+* https://codepen.io/shooft/pen/RwoGVBp > voorbeeld van Sanne
 
 * https://codepen.io/kimvz/pen/QwWpdVX 
-* https://codepen.io/shooft/pen/RwoGVBp > voorbeeld van Sanne
 * https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes
 * https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timing-function
 * https://developer.mozilla.org/en-US/docs/Web/CSS/animation
@@ -44,6 +44,7 @@ In de introductie week van de eindprojecten had ik als onderwerp Scroll-animatie
 ---
 
 ## Box-shadows
+
 
 ---
 
