@@ -196,8 +196,11 @@ Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er 
 
 <details>
 <summary> Achtergrond image vergroten </summary>
-![pixel-background2](https://github.com/user-attachments/assets/0b227be5-f3f6-4b0c-b6c8-cc396b453924)
-![Kirby_background2](https://github.com/user-attachments/assets/fd8d2603-e8db-4ef1-b928-5a17ad2b7dc5)
+Dit is de foto die ik heb gebruikt als achtergrond voor mijn website. De oorspronkelijke image was kleiner en korter. Samen met Stijn hebben wij in photoshop de image vergroot en de bloemen wegge-edit! 
+
+<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 36" src="https://github.com/user-attachments/assets/3395e59d-89ee-46b4-93f9-7561affa4ce5" />
+
+<img width="500" alt="Scherm­afbeelding 2025-03-19 om 13 47 44" src="https://github.com/user-attachments/assets/fecab6d6-6cb7-4192-9436-7c5fad632a46" />
 
 </details>
  
