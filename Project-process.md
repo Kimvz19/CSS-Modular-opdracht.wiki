@@ -199,6 +199,7 @@ Voor de fonts had ik pixelsans gebruikt aangezien de style van mijn website op p
 <details>
 <summary> Radio buttons customizen </summary>
 Ik vond de ratio buttons niet passen bij de stijl die ik nu aanhield dus heb ik de appearance :none; gezet en ben ik de radio buttons opnieuw gaan stijlen. Elke input heeft zijn eigen value. De value is gekoppeld background-color : var(custom property)
+<br>
 
 <img width="196" alt="Scherm­afbeelding 2025-03-19 om 13 58 52" src="https://github.com/user-attachments/assets/1a8b6c0e-df06-45b5-8d1a-348c1e8c8f9d" />
 
