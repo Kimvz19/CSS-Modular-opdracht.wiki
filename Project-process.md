@@ -40,3 +40,7 @@ Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb no
 <img width="200" alt="Scherm­afbeelding 2025-03-11 om 09 46 52" src="https://github.com/user-attachments/assets/d16bcdf1-1ea4-4360-b1f2-919d43d49fed" />
 <img width="200" alt="Scherm­afbeelding 2025-03-11 om 09 47 19" src="https://github.com/user-attachments/assets/ee5f01ff-4164-40a3-8ce7-6a13bb0be4dd" />
 
+
+***
+
+### Buttons maken 
