@@ -84,15 +84,18 @@ Codepen eigen gemaakte Kirby : https://codepen.io/kimvz/pen/qEBorZM
 
 Vanaf het begin van het project wist ik dat het stylen en de plaatsing van de buttons het moeilijkste zou vinden. Ik heb nooit gewerkt met position:absolute of relative, right, left enzv. , ook heb ik nooit button moeten stijlen als console buttons met ::before, ::after, box-shadows of met gradients. Dit was allemaal voor mij erg nieuw, maar dat houdt niet in dat ik het niet leuk vond om te doen. Wel heeft het mij veel tijd en concentratie gekost!🥲
 
+<img width="500" alt="Scherm­afbeelding 2025-03-16 om 09 42 27" src="https://github.com/user-attachments/assets/37012e21-3dda-4541-83b4-e80a74280c67" />
+
+
 <details>
 <summary> Opzet buttons</summary>
 Ik gaf al aan hierboven dat ik het lastig vond om de buttons te stijlen. Ik ben eerst gaan werken met wat ik wist: ul's en li's. Achteraf gezien was dit de beste manier om het aan te pakken want later ben ik van de ul een container query gaan maken en was het niet te veel sleutelen aan de opzet. 
 
+<img width="400" alt="Scherm­afbeelding 2025-03-16 om 22 15 00" src="https://github.com/user-attachments/assets/db71cea1-e897-4531-9fca-53e72ec3e093" />
+
 Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zijn en ook hoe ik ze dan ging positioneren. Ik kwam vaak in de knoop dat iets al relative was waardoor ik het positioneren opeens niet meer kon, maar door gebruik te maken van ul's en de container query met daarin gebruik van grid, kon ik de buttons op de juiste plaats zetten!
 
-<img width="300" alt="Scherm­afbeelding 2025-03-16 om 22 15 00" src="https://github.com/user-attachments/assets/db71cea1-e897-4531-9fca-53e72ec3e093" />
-
-<img width="450" alt="Scherm­afbeelding 2025-03-19 om 12 38 44" src="https://github.com/user-attachments/assets/a9c41c52-e9c6-4afa-ada1-e41b2e878bb3" />
+<img width="200" alt="Scherm­afbeelding 2025-03-19 om 12 38 44" src="https://github.com/user-attachments/assets/a9c41c52-e9c6-4afa-ada1-e41b2e878bb3" />
 
 </details>
 
