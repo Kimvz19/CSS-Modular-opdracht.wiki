@@ -56,11 +56,9 @@ dus die heb ik opgelost door nog een stukje code toe te voegen.
 </details>
 
 ---
-
-Ik heb toen de code uit de codepen verwerkt in de code die ik ervoor al had opgesteld. Wat heb ik 10 maart toegevoegd:
+Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die ik daarvoor had opgesteld. Wat heb ik toegevoegd:
 * het scherm
-* L-button & R-button
-
+* L-button & R-button > deze heb ik uiteindelijk wel weer weggehaald
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 27" src="https://github.com/user-attachments/assets/53e9e47f-f16b-4b53-b1e2-54d181d2531d" />
@@ -76,7 +74,6 @@ Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb no
 
 <img width="200" alt="Scherm­afbeelding 2025-03-11 om 09 46 52" src="https://github.com/user-attachments/assets/d16bcdf1-1ea4-4360-b1f2-919d43d49fed" />
 <img width="200" alt="Scherm­afbeelding 2025-03-11 om 09 47 19" src="https://github.com/user-attachments/assets/ee5f01ff-4164-40a3-8ce7-6a13bb0be4dd" />
-
 
 ***
 
