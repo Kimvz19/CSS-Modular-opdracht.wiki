@@ -3,7 +3,11 @@ Mijn bronnenlijst is vrij uitgebreidt, in het kort:
 <br>
 <br>
 Ik heb veel gebruik gemaakt van mdn voor uitleg, voorbeelden uit codepens (vooral van Sanne) & workshops.
-Daarnaast heb ik zelf ook codepens aangemaakt om in te oefenen. Ik heb pogingen gedaan om Chat.GPT me te gebruiken, maar voor dit project met pixel art & animaties, heb ik daar niks aan gehad dus daarom staat het niet in de bronnenlijst!
+Daarnaast heb ik zelf ook codepens aangemaakt om in te oefenen.
+
+<br>
+<br>
+Ik heb pogingen gedaan om Chat.GPT te gebruiken, maar voor dit project met pixel art & animaties heb ik daar niks aan gehad omdat het alleen maar flut antwoorden gaf, dus daarom staat het niet in de bronnenlijst!
 
 
 ***Font Pixelify van Google***
