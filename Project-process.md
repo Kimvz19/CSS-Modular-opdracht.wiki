@@ -104,7 +104,7 @@ Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zij
 <details>
 <summary> Styling buttons</summary>
 <br>
-Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moest ik weer met elementen werken waar ik nog weinig kennis van had, dus ben ik maar wat dingen gaan uitproberen totdat het werkte. Was zeker niet makkelijk, maar alles kost tijd! Hier is in foto's te zien hoe het proces verliep:
+Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moest ik weer met elementen werken waar ik nog weinig kennis van had, dus ben ik maar wat dingen gaan uitproberen totdat het werkte. Was zeker niet makkelijk, maar alles kost tijd! Hier is in foto's te zien hoe het proces verliep. Kijk bij "onderzoeken voor project" voor meer informatie. 
 <br>
 
 <img width="126" alt="Scherm­afbeelding 2025-03-19 om 12 51 25" src="https://github.com/user-attachments/assets/c9d0bba5-5bc3-47b8-b748-7adb2d1c5fad" />
@@ -128,19 +128,28 @@ Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moes
 
 <details>
 <summary> Onderzoek: wat is het?</summary>
+Bij mijn tweede voortgangsgesprek kwam het naar boven dat ik voor mijn project wel gebruik kan maken van container queries. Destijds wist ik niet wat het was, dus ben ik het gaan opzoeken gaan onderzoeken. Kijk bij "onderzoeken voor project" voor meer informatie. 
+
 </details>
 
 <details>
 <summary> Waar ga ik het voor gebruiken?</summary>
+Ik heb de container query gebruikt voor de ul van de buttons. Ik merkte dat ik moeite had met het plaatsen van de buttons. Aangezien container queries meeschalen en dit ook nog een probleem was voor mij, leek het mij een goede oplossing om de container hier te gebruiken. Bij de bron van mdn over container queries kon ik veel informatie en heb ik het toe kunnen voegen aan mijn project. Hierdoor is de positie van mijn buttons nu op de juiste plek! Kijk bij "onderzoeken voor project" voor meer informatie. 
+
+<img width="1355" alt="Scherm­afbeelding 2025-03-16 om 22 15 00" src="https://github.com/user-attachments/assets/5a1aa50e-87a8-4c1d-98ea-f5b593d66553" />
+
 </details>
 
 
 ***
 
 ## Form & inputvelden
+<img width="1200" alt="Scherm­afbeelding 2025-03-18 om 20 30 18" src="https://github.com/user-attachments/assets/9ea1c807-e4e5-4da7-ba7b-18d3b3fa8db4" />
 
 <details>
 <summary> Choose backgrounds - option </summary>
+Ik heb deze optie later toegevoegd aan mijn project. In eerste instantie was er alleen de forest, maar ik wilde de gebruiker meer controle geven over het design. Ik heb 1 background op checked staan als default, maar als zij voor een andere kiezen, wordt die weergegeven.
+
 </details>
 
 <details>
