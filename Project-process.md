@@ -93,6 +93,9 @@ Ik gaf al aan hierboven dat ik het lastig vond om de buttons te stijlen. Ik ben 
 
 <img width="400" alt="Scherm­afbeelding 2025-03-16 om 22 15 00" src="https://github.com/user-attachments/assets/db71cea1-e897-4531-9fca-53e72ec3e093" />
 
+<img width="400" alt="Scherm­afbeelding 2025-03-19 om 12 46 59" src="https://github.com/user-attachments/assets/935160fd-bb73-4a94-bd00-4fff410e8402" />
+
+
 Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zijn en ook hoe ik ze dan ging positioneren. Ik kwam vaak in de knoop dat iets al relative was waardoor ik het positioneren opeens niet meer kon, maar door gebruik te maken van ul's en de container query met daarin gebruik van grid, kon ik de buttons op de juiste plaats zetten!
 
 <img width="200" alt="Scherm­afbeelding 2025-03-19 om 12 38 44" src="https://github.com/user-attachments/assets/a9c41c52-e9c6-4afa-ada1-e41b2e878bb3" />
