@@ -1,4 +1,4 @@
-## 28 februari
+## 28 februari - 1ste gesprek 
 Eerste feedback moment van dit project, als eerst moest ik mijn wiki opmaken van dit project. Wat zijn je doelen voor dit project? Hoe ga je het aanpakken? Ik heb dit na het feedbackmoment toegevoegd. Voor bronnenlijst is het belangrijk dat er word vermeld waarvoor je het hebt gebruikt en wanneer en welk stukje code.
 <br>
 <br>
@@ -12,7 +12,7 @@ Ik heb uitgeschreven wat mijn doel is voor :
 <img width="400" alt="Scherm­afbeelding 2025-03-07 om 10 33 21" src="https://github.com/user-attachments/assets/b107d673-a0cc-4722-b6fc-dedb959c2bb9" />
 
 
-## 7 maart 
+## 7 maart - 2ste gesprek 
 Tweede feedback moment van dit project, bij dit gesprek ging het vooral over hoe ver ben je nu? Loop je tegen dingen aan? Gaat het zoals je wilt? Tijdens het gesprek heb ik laten zien dat ik bezig was met het opzetten van de basis van de Nintendo. Ik had toen ook 2 buttons toegevoegd, L-button & R-button. Deze daarentegen had ik met margin gepositioneerd. Dit was niet goed, ook was mijn html code niet goed genest en niet goed opgemaakt waardoor het stijlen erg moeilijk werd! Dit moest anders dus eigenlijk moet de structuur van mijn html helemaal anders. Maar door de eerste poging had ik wel al een deel van de basic styling kunnen opmaken.
 <br>
 <br>
@@ -28,7 +28,7 @@ Na het opzetten van de structuur ben ik hierop verder gaan bouwen! En het ging a
 
 
 
-## 14 maart 
+## 14 maart - 3ste gesprek 
 Derde feedback moment van dit project, ik heb deze week veel progressie gemaakt. Ik heb veel experimentjes gedaan met het maken van buttons, animatie maken van kirby in pixel art, font met pixel style toevoegen, basis styling op de nintendo, screen van de nintendo toevoegen. Mijn grootste doel was om de basis van de nintendo neer te zetten. De buttons hadden nog geen styling en het was ver van af, maar de basis html en de nintendo stond! Dit gesprek ging meer over: Weet je wat de voorwaarden zijn van de project? Wat ga je nog doen? Heb je nog hulp nodig? Er is namelijk nog 1 week om aan het project dus het is wel hard doorwerken!!!
 
 <img width="300" alt="Scherm­afbeelding 2025-03-11 om 09 36 13" src="https://github.com/user-attachments/assets/fe069756-cf06-4612-b79f-e579d8ebe54e" />
