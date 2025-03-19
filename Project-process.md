@@ -105,6 +105,7 @@ Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zij
 <summary> Styling buttons</summary>
 <br>
 Het stijlen van de buttons vond ik super leuk, maar ook erg lastig. Wederom moest ik weer met elementen werken waar ik nog weinig kennis van had, dus ben ik maar wat dingen gaan uitproberen totdat het werkte. Was zeker niet makkelijk, maar alles kost tijd! Hier is in foto's te zien hoe het proces verliep:
+<br>
 
 <img width="126" alt="Scherm­afbeelding 2025-03-19 om 12 51 25" src="https://github.com/user-attachments/assets/c9d0bba5-5bc3-47b8-b748-7adb2d1c5fad" />
 
