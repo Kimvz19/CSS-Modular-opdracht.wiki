@@ -70,8 +70,8 @@ Nadat ik samen met Sanne heb gezeten, heb ik de codepen verwerkt in de code die 
 Op de website "Pixel Art CSS" heb ik Kirby nagemaakt in Pixel variant. Ik heb nog niet de juiste kleuren gebruikt, want hier wilde ik custom properties gebruiken. De link naar de website : https://pixelartcss.com/ 
 Uiteindelijk heb ik er toch voor gekozen om mijn pixel kirby niet op de website te zetten. Ik had de kirby pixel art te groot gemaakt en het leidde te veel af van het console, namelijk de nintendo. Wel heb ik veel geleerd van het proces van het maken van de kirby
 
-### Code kirby
-bron codepen eigen gemaakte kirby : https://codepen.io/kimvz/pen/qEBorZM
+### Code Kirby
+Codepen eigen gemaakte Kirby : https://codepen.io/kimvz/pen/qEBorZM
 
 <img width="400" alt="Scherm­afbeelding 2025-03-11 om 09 42 18" src="https://github.com/user-attachments/assets/ab7975e5-fe1a-4c70-b9e5-ee9a0236d5eb" />
 
@@ -86,6 +86,14 @@ Vanaf het begin van het project wist ik dat het stylen en de plaatsing van de bu
 
 <details>
 <summary> Opzet buttons</summary>
+Ik gaf al aan hierboven dat ik het lastig vond om de buttons te stijlen. Ik ben eerst gaan werken met wat ik wist: ul's en li's. Achteraf gezien was dit de beste manier om het aan te pakken want later ben ik van de ul een container query gaan maken en was het niet te veel sleutelen aan de opzet. 
+
+Door de ul's was het overzichtelijk voor mij om te zien wat de volgorde ging zijn en ook hoe ik ze dan ging positioneren. Ik kwam vaak in de knoop dat iets al relative was waardoor ik het positioneren opeens niet meer kon, maar door gebruik te maken van ul's en de container query met daarin gebruik van grid, kon ik de buttons op de juiste plaats zetten!
+
+<img width="300" alt="Scherm­afbeelding 2025-03-16 om 22 15 00" src="https://github.com/user-attachments/assets/db71cea1-e897-4531-9fca-53e72ec3e093" />
+
+<img width="450" alt="Scherm­afbeelding 2025-03-19 om 12 38 44" src="https://github.com/user-attachments/assets/a9c41c52-e9c6-4afa-ada1-e41b2e878bb3" />
+
 </details>
 
 <details>
